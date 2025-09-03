@@ -9,6 +9,8 @@ async function getAllPosts() {
     const data = await  response.json()
     console.log(data)
     
+    loading.classList.add("esconder")
+    
     data.map((post)=>{
         const titulo = document.createElement("h2")
         const texto = document.createElement("p")
